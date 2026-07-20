@@ -205,6 +205,14 @@ button{ font-family: var(--sans); cursor: pointer; background: none; border: 0; 
 }
 .story__block:hover .story__media img{ transform: scale(1.045); }
 
+/* ============ LEGACY SLIDESHOW ============ */
+.legacy-slideshow{ position:relative; }
+.legacy-slideshow img{
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  opacity:0; transition: opacity 1.1s var(--ease); filter: saturate(1.02) contrast(1.03);
+}
+.legacy-slideshow img.is-active{ opacity:1; }
+
 /* ============ TIMELINE ============ */
 .timeline{ padding: 60px 0 100px; background: var(--beige-dim); overflow:hidden; }
 .timeline__head{ padding: 0 clamp(20px,4vw,56px); margin-bottom: 60px; }
