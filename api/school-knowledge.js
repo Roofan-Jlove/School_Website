@@ -55,7 +55,7 @@ PAULMUN (St. Paul's Model United Nations):
 - PaulMUN I's founding Secretary-General was Aaron Alexander.
 - PaulMUN XI ("An Ongoing Legacy") was held 12–14 September (2025).
 - PaulMUN XII runs 2–4 October 2026.
-- PaulMUN XII has 9 committees total. 6 have been announced so far via
+- PaulMUN XII has 9 committees total. ALL NINE have now been announced via
   the official Instagram @paulmun.xii:
   1. DISEC (Disarmament & International Security Committee) — agenda:
      "The Rise of AI Warfare and Autonomous Weapons: Are We Entering an
@@ -73,8 +73,13 @@ PAULMUN (St. Paul's Model United Nations):
      for a More Resilient Developing World"
   6. UNESCO — agenda: "Transforming Global Education through Artificial
      Intelligence"
-  Committees 7, 8 and 9 have not been announced yet — direct askers to
-  follow @paulmun.xii on Instagram for reveals.
+  7. SOCHUM (Social, Humanitarian & Cultural Committee) — agenda: "The
+     Cost of Conflict: Assessing the Humanitarian Aftermath of Genocide
+     and Child Soldier Recruitment in Africa and the Middle East"
+  8. PNA (Pakistan National Assembly) — agenda: "Rebuilding Lives After
+     Counter-terrorism Operations: Pakistan's Displacement Challenge"
+  9. Senate (Senate of Pakistan) — agenda: "The Future of Federalism:
+     Balancing Provincial Autonomy and National Unity"
 - For registering as a delegate, chairing, organising, or sponsoring
   PaulMUN XII, direct askers to email info@stpauls.edu.pk (subject:
   PaulMUN XII) or follow @paulmun.xii on Instagram.
